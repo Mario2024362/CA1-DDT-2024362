@@ -17,4 +17,5 @@ contract UrbanMoveTaxi {
         bytes32 pickupHash;                             
         bytes32 dropoffHash;                              
         Status status;                                    
-    }}
+    }
+    }
