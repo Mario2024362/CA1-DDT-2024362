@@ -2,7 +2,6 @@
 pragma solidity ^0.8.0;                                   // Use a Solidity 0.8.x compiler.
 
 
-
 contract UrbanMoveTaxi {                               
 
     address public owner;                                 
@@ -18,4 +17,4 @@ contract UrbanMoveTaxi {
         bytes32 dropoffHash;                              
         Status status;                                    
     }
-    } 
+    }
