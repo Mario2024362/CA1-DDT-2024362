@@ -18,4 +18,4 @@ contract UrbanMoveTaxi {
         bytes32 dropoffHash;                              
         Status status;                                    
     }
-    }
+    } 
